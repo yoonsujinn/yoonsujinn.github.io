@@ -191,29 +191,29 @@
 }
 
 .subPjBox.subPjBox_portfolio2024 .subPjImg {
-  background-image: url(/src/assets/project/portfolio2024.png);
+  background-image: url(../../src/assets/project/portfolio2024.png);
   background-color: #000;
 }
 
 .subPjBox.subPjBox_greenCardSupport .subPjImg {
-  background-image: url(/src/assets/project/greenCardCustomerService.png);
+  background-image: url(../../src/assets/project/greenCardCustomerService.png);
   background-position: top center;
 }
 
 .subPjBox.subPjBox_listUI .subPjImg {
-  background-image: url(/src/assets/project/listUI.png?t=1771910651327);
+  background-image: url(../../src/assets/project/listUI.png?t=1771910651327);
 }
 
 .subPjBox.subPjBox_clipPath .subPjImg {
-  background-image: url(/src/assets/project/clipPath.png);
+  background-image: url(../../src/assets/project/clipPath.png);
 }
 
 .subPjBox.subPjBox_luckyWheel .subPjImg {
-  background-image: url(/src/assets/project/luckyWheel.png);
+  background-image: url(../../src/assets/project/luckyWheel.png);
 }
 
 .subPjBox.subPjBox_findTheNumber .subPjImg {
-  background-image: url(/src/assets/project/findTheNumber.png);
+  background-image: url(../../src/assets/project/FindtheNumber.png);
   background-color: #f1eff8;
 }
 
