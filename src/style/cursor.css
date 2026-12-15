@@ -1,40 +1,38 @@
 .mouseEle {
   position: fixed;
-  top: 1px;
-  left: 1px;
-  width: 2rem;
-  aspect-ratio: 1/1;
-  border-radius: 50%;
-  pointer-events: none;
-  background: var(--pink_1);
-  mix-blend-mode: multiply;
   z-index: 20;
-}
-
-.mouseEle.active {
-  width: 0rem;
+  top: 0px;
+  left: 0px;
+  width: 3rem;
+  aspect-ratio: 1/1;
+  mix-blend-mode: multiply;
+  pointer-events: none;
 }
 
 .mouseEle.remove {
   opacity: 0;
 }
 
-.mouseEle.active:after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  aspect-ratio: 1 / 1;
-  border-radius: 50%;
-  border: 2px solid var(--pink_1);
+.mouseEle.active {
+  mix-blend-mode: normal;
+}
+.mouseEle path {
+  stroke: var(--pink_1);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: 0.3s;
+}
+
+.mouseEle.active path {
   animation: mouseEleAni 1.5s infinite;
 }
+
 @keyframes mouseEleAni {
   0% {
-    width: 0.5rem;
+    stroke: #fff;
   }
   100% {
-    width: 5rem;
+    stroke: var(--pink_1);
   }
 }
